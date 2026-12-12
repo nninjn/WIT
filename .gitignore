@@ -1,0 +1,13 @@
+/model/wit-8b/
+/results/
+/runs/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.safetensors
+*.jsonl
+*.zip
+*.tar.zst
+.DS_Store
